@@ -1,0 +1,55 @@
+RATING-BASED CROSS-VALIDATION RESULTS
+========================================
+
+Date: 2025-09-12 18:44:43
+Folds: 3
+Min Ratings per User: 20
+Dataset: /home/menda/Documents/FIUBA/Modelo - Trabajo Profesional /data/XWines_Slim_150K_ratings.csv
+Split Method: Rating-based (not user-based)
+
+OVERALL COMPARISON:
+--------------------
+
+HYBRID MODEL:
+  Mean RMSE: 0.9975 ± 0.0045
+  Mean MAE: 0.8451 ± 0.0051
+  Total Predictions: 48400
+  Total Users: 5462
+  Valid Folds: 3
+
+TREE DEEPFM MODEL:
+  Mean RMSE: 0.4987 ± 0.0008
+  Mean MAE: 0.3694 ± 0.0011
+  Total Predictions: 48400
+  Total Users: 5462
+  Valid Folds: 3
+
+REAL DEEPFM MODEL:
+  Mean RMSE: 0.9975 ± 0.0045
+  Mean MAE: 0.8451 ± 0.0051
+  Total Predictions: 48400
+  Total Users: 5462
+  Valid Folds: 3
+
+FIXED DEEPFM MODEL:
+  Mean RMSE: 0.9975 ± 0.0045
+  Mean MAE: 0.8451 ± 0.0051
+  Total Predictions: 48400
+  Total Users: 5462
+  Valid Folds: 3
+
+
+PER-FOLD RESULTS:
+--------------------
+Hybrid - Fold 1: RMSE=1.0011, MAE=0.8497
+Tree DeepFM - Fold 1: RMSE=0.4976, MAE=0.3681
+Real DeepFM - Fold 1: RMSE=1.0011, MAE=0.8497
+Fixed DeepFM - Fold 1: RMSE=1.0011, MAE=0.8497
+Hybrid - Fold 2: RMSE=0.9912, MAE=0.8380
+Tree DeepFM - Fold 2: RMSE=0.4989, MAE=0.3706
+Real DeepFM - Fold 2: RMSE=0.9912, MAE=0.8380
+Fixed DeepFM - Fold 2: RMSE=0.9912, MAE=0.8380
+Hybrid - Fold 3: RMSE=1.0003, MAE=0.8477
+Tree DeepFM - Fold 3: RMSE=0.4996, MAE=0.3695
+Real DeepFM - Fold 3: RMSE=1.0003, MAE=0.8477
+Fixed DeepFM - Fold 3: RMSE=1.0003, MAE=0.8477

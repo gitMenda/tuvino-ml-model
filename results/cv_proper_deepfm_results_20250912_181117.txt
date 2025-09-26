@@ -1,0 +1,36 @@
+PROPER DEEPFM CROSS-VALIDATION RESULTS
+========================================
+
+Date: 2025-09-12 18:11:17
+Folds: 3
+Min Ratings per User: 20
+Dataset: /home/menda/Documents/FIUBA/Modelo - Trabajo Profesional /data/XWines_Slim_150K_ratings.csv
+
+Per-fold Results:
+Fold 1:
+  Train Ratings: 32492
+  Test Ratings: 15908
+  RMSE: nan
+  MAE: nan
+  Predictions: 0
+  Users: 0
+  Error: index out of range in self
+
+Fold 2:
+  Train Ratings: 31865
+  Test Ratings: 16535
+  RMSE: nan
+  MAE: nan
+  Predictions: 0
+  Users: 0
+  Error: index out of range in self
+
+Fold 3:
+  Train Ratings: 32443
+  Test Ratings: 15957
+  RMSE: nan
+  MAE: nan
+  Predictions: 0
+  Users: 0
+  Error: index out of range in self
+

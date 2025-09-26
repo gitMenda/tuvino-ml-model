@@ -1,0 +1,14 @@
+Hybrid DeepFM Cross-Validation Results
+=============================================
+
+Number of folds: 5
+Mean RMSE: 0.5858 ± 0.0030
+Mean MAE: 0.4376 ± 0.0021
+
+Per-fold results:
+------------------------------
+Fold 1: RMSE=0.5880, MAE=0.4414
+Fold 2: RMSE=0.5829, MAE=0.4372
+Fold 3: RMSE=0.5862, MAE=0.4359
+Fold 4: RMSE=0.5897, MAE=0.4382
+Fold 5: RMSE=0.5820, MAE=0.4355

@@ -1,0 +1,19 @@
+Baseline Content-Based Recommender - Cross-Validation Results
+============================================================
+
+Model: Cosine Similarity Baseline
+Dataset: XWines_Slim
+Cross-validation: 5 folds
+
+Fold Results:
+------------------------------
+Fold 1: RMSE=1.3303, MAE=1.1683
+Fold 2: RMSE=1.3382, MAE=1.1759
+Fold 3: RMSE=1.3370, MAE=1.1729
+Fold 4: RMSE=1.3377, MAE=1.1735
+Fold 5: RMSE=1.3408, MAE=1.1764
+
+Summary Statistics:
+------------------------------
+Mean RMSE: 1.3368 ± 0.0035
+Mean MAE: 1.1734 ± 0.0029

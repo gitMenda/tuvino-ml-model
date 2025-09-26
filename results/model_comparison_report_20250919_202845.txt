@@ -1,0 +1,25 @@
+RECOMMENDER SYSTEM MODEL COMPARISON REPORT
+============================================================
+
+Dataset: XWines_Slim (150K ratings, 1K wines)
+Evaluation: 5-fold Cross-Validation
+Generated: 2025-09-19 20:28:45
+
+PERFORMANCE RESULTS:
+------------------------------
+                                RMSE     MAE  RMSE_Rank  MAE_Rank
+Hybrid DeepFM                 0.5711  0.4222        1.0       1.0
+DeepFM (Collaborative)        0.5720  0.4283        2.0       2.0
+Baseline (Cosine Similarity)  1.3368  1.1734        3.0       3.0
+NMF (Matrix Factorization)    2.7589  2.2713        4.0       4.0
+
+KEY INSIGHTS:
+------------------------------
+• Best RMSE: Hybrid DeepFM (0.5711)
+• Best MAE: Hybrid DeepFM (0.4222)
+• RMSE improvement: 79.3% (best vs worst)
+• MAE improvement: 81.4% (best vs worst)
+
+• Total models compared: 4
+• Performance range (RMSE): 0.5711 - 2.7589
+• Performance range (MAE): 0.4222 - 2.2713

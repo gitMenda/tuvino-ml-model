@@ -1,0 +1,20 @@
+Neural Collaborative Filtering (NCF) - Cross-Validation Results
+============================================================
+
+Model: Neural Collaborative Filtering
+Dataset: XWines_Slim
+Cross-validation: 5 folds
+Features: User-Item interactions only (no content features)
+
+Fold Results:
+------------------------------
+Fold 1: RMSE=0.4796, MAE=0.3501
+Fold 2: RMSE=0.4746, MAE=0.3473
+Fold 3: RMSE=0.4773, MAE=0.3494
+Fold 4: RMSE=0.4801, MAE=0.3523
+Fold 5: RMSE=0.4793, MAE=0.3507
+
+Summary Statistics:
+------------------------------
+Mean RMSE: 0.4782 ± 0.0020
+Mean MAE: 0.3500 ± 0.0016

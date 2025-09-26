@@ -1,0 +1,26 @@
+RECOMMENDER SYSTEM MODEL COMPARISON REPORT
+============================================================
+
+Dataset: XWines_Slim (150K ratings, 1K wines)
+Evaluation: 5-fold Cross-Validation
+Generated: 2025-09-21 19:54:20
+
+PERFORMANCE RESULTS:
+------------------------------
+                                RMSE     MAE  RMSE_Rank  MAE_Rank
+NCF (Neural CF)               0.4782  0.3500        1.0       1.0
+Hybrid DeepFM                 0.5711  0.4222        2.0       2.0
+DeepFM (Collaborative)        0.5720  0.4283        3.0       3.0
+Baseline (Cosine Similarity)  1.3368  1.1734        4.0       4.0
+NMF (Matrix Factorization)    2.7589  2.2713        5.0       5.0
+
+KEY INSIGHTS:
+------------------------------
+• Best RMSE: NCF (Neural CF) (0.4782)
+• Best MAE: NCF (Neural CF) (0.3500)
+• RMSE improvement: 82.7% (best vs worst)
+• MAE improvement: 84.6% (best vs worst)
+
+• Total models compared: 5
+• Performance range (RMSE): 0.4782 - 2.7589
+• Performance range (MAE): 0.3500 - 2.2713

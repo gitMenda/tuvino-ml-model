@@ -1,0 +1,39 @@
+FIXED DEEPFM CROSS-VALIDATION RESULTS
+======================================
+
+Date: 2025-09-12 18:16:57
+Folds: 3
+Min Ratings per User: 20
+Dataset: /home/menda/Documents/FIUBA/Modelo - Trabajo Profesional /data/XWines_Slim_150K_ratings.csv
+
+Overall Results:
+  Mean RMSE: 0.9973 ± 0.0098
+  Mean MAE: 0.8449 ± 0.0128
+  Total Predictions: 48400
+  Total Users: 1821
+
+Per-fold Results:
+Fold 1:
+  Train Ratings: 32492
+  Test Ratings: 15908
+  RMSE: 0.9855
+  MAE: 0.8278
+  Predictions: 15908
+  Users: 607
+
+Fold 2:
+  Train Ratings: 31865
+  Test Ratings: 16535
+  RMSE: 1.0094
+  MAE: 0.8585
+  Predictions: 16535
+  Users: 607
+
+Fold 3:
+  Train Ratings: 32443
+  Test Ratings: 15957
+  RMSE: 0.9971
+  MAE: 0.8485
+  Predictions: 15957
+  Users: 607
+

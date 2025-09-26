@@ -1,0 +1,32 @@
+SIMPLE DEEPFM MODEL TEST RESULTS
+========================================
+
+Test Date: 2025-09-10 23:04:19
+Sample Size: 100,000
+Min Ratings per User: 20
+Test Users: 117
+Total Predictions: 50
+Overall RMSE: 0.4957
+Overall MAE: 0.4162
+
+Sample Predictions:
+Actual: 5.00, Predicted: 4.78, Error: 0.22
+Actual: 3.00, Predicted: 2.92, Error: 0.08
+Actual: 4.50, Predicted: 4.51, Error: 0.01
+Actual: 1.50, Predicted: 1.19, Error: 0.31
+Actual: 4.00, Predicted: 4.42, Error: 0.42
+Actual: 4.50, Predicted: 4.54, Error: 0.04
+Actual: 5.00, Predicted: 4.12, Error: 0.88
+Actual: 4.00, Predicted: 4.41, Error: 0.41
+Actual: 4.50, Predicted: 4.09, Error: 0.41
+Actual: 5.00, Predicted: 4.21, Error: 0.79
+Actual: 4.50, Predicted: 4.33, Error: 0.17
+Actual: 5.00, Predicted: 4.60, Error: 0.40
+Actual: 5.00, Predicted: 4.34, Error: 0.66
+Actual: 5.00, Predicted: 4.43, Error: 0.57
+Actual: 4.50, Predicted: 4.49, Error: 0.01
+Actual: 5.00, Predicted: 4.68, Error: 0.32
+Actual: 4.50, Predicted: 4.39, Error: 0.11
+Actual: 4.50, Predicted: 4.80, Error: 0.30
+Actual: 4.00, Predicted: 4.69, Error: 0.69
+Actual: 5.00, Predicted: 4.57, Error: 0.43

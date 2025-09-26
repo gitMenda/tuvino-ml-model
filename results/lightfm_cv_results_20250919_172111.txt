@@ -1,0 +1,17 @@
+LightFM Cross-Validation Results
+========================================
+
+Number of folds: 5
+Mean RMSE: 2.7589 ± 0.0098
+Mean MAE: 2.2713 ± 0.0127
+Mean Correlation: 0.4329 ± 0.0092
+Mean Precision@10: 0.5758 ± 0.0076
+Mean Recall@10: 0.4310 ± 0.0059
+
+Per-fold results:
+------------------------------
+Fold 1: RMSE=2.7732, MAE=2.2888, Correlation=0.4365, P@10=0.5626, R@10=0.4222
+Fold 2: RMSE=2.7592, MAE=2.2722, Correlation=0.4478, P@10=0.5785, R@10=0.4312
+Fold 3: RMSE=2.7610, MAE=2.2783, Correlation=0.4198, P@10=0.5750, R@10=0.4317
+Fold 4: RMSE=2.7424, MAE=2.2506, Correlation=0.4311, P@10=0.5861, R@10=0.4406
+Fold 5: RMSE=2.7585, MAE=2.2667, Correlation=0.4295, P@10=0.5768, R@10=0.4292
