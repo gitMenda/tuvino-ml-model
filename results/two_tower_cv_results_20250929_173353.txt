@@ -1,0 +1,26 @@
+TWO TOWER MODEL CROSS-VALIDATION RESULTS
+==================================================
+
+Date: 2025-09-29 17:33:53
+Folds: 5
+Min Ratings per User: 20
+Dataset: data/XWines_Slim_150K_ratings.csv
+Split Method: Rating-based (not user-based)
+
+OVERALL RESULTS:
+--------------------
+Valid Folds: 5
+Mean RMSE: 0.5373 ± 0.0271
+Mean MAE: 0.4017 ± 0.0160
+Total Predictions: 48400
+Total Users: 9058
+Mean Training RMSE: 0.5240 ± 0.0239
+
+
+PER-FOLD RESULTS:
+--------------------
+Fold 1: RMSE=0.5867, MAE=0.4319, Predictions=9680, Users=1811
+Fold 2: RMSE=0.5225, MAE=0.3866, Predictions=9680, Users=1811
+Fold 3: RMSE=0.5453, MAE=0.4028, Predictions=9680, Users=1816
+Fold 4: RMSE=0.5113, MAE=0.3917, Predictions=9680, Users=1811
+Fold 5: RMSE=0.5208, MAE=0.3954, Predictions=9680, Users=1809

@@ -9,10 +9,11 @@ PERFORMANCE RESULTS:
 ------------------------------
                                 RMSE     MAE  RMSE_Rank  MAE_Rank
 NCF (Neural CF)               0.4782  0.3500        1.0       1.0
-Hybrid DeepFM                 0.5711  0.4222        2.0       2.0
-DeepFM (Collaborative)        0.5720  0.4283        3.0       3.0
-Baseline (Cosine Similarity)  1.3368  1.1734        4.0       4.0
-NMF (Matrix Factorization)    2.7589  2.2713        5.0       5.0
+Two Tower                     0.5509  0.4179        2.0       2.0
+Hybrid DeepFM                 0.5711  0.4222        3.0       3.0
+DeepFM (Collaborative)        0.5720  0.4283        4.0       4.0
+Baseline (Cosine Similarity)  1.3368  1.1734        5.0       5.0
+NMF (Matrix Factorization)    2.7589  2.2713        6.0       6.0
 
 KEY INSIGHTS:
 ------------------------------

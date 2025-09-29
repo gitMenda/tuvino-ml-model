@@ -22,6 +22,7 @@ from lightfm_hybrid_recommender import LightFMHybridWineRecommender
 from cv_tree_deepfm_test import CVTreeDeepFMRecommender
 from cv_real_deepfm_test import CVRealDeepFMRecommender
 from cv_fixed_deepfm_test import CVFixedDeepFMRecommender
+from cv_two_tower_test import CVTwoTowerTester
 import warnings
 warnings.filterwarnings('ignore')
 
@@ -267,7 +268,8 @@ class CVRatingBasedTester:
                 'Hybrid': LightFMHybridWineRecommender,
                 'Tree DeepFM': CVTreeDeepFMRecommender,
                 'Real DeepFM': CVRealDeepFMRecommender,
-                'Fixed DeepFM': CVFixedDeepFMRecommender
+                'Fixed DeepFM': CVFixedDeepFMRecommender,
+                'Two Tower': CVTwoTowerTester
             }
             
             # Step 4: Run cross-validation for all models
@@ -277,9 +279,27 @@ class CVRatingBasedTester:
                 print(f"\n--- FOLD {fold_num + 1} ---")
                 
                 for model_name, model_class in models.items():
-                    fold_results = self.train_and_evaluate_fold(
-                        fold_num, train_idx, test_idx, model_name, model_class
-                    )
+                    if model_name == 'Two Tower':
+                        # Handle Two Tower model separately
+                        two_tower_tester = CVTwoTowerTester(
+                            ratings_path=self.ratings_path,
+                            wines_path=self.wines_path,
+                            n_folds=1,  # Single fold for this specific test
+                            min_ratings_per_user=self.min_ratings_per_user
+                        )
+                        two_tower_tester.ratings = self.ratings
+                        two_tower_tester.wines = self.wines
+                        two_tower_tester.valid_users = self.valid_users
+                        two_tower_tester.rating_folds = [(train_idx, test_idx)]
+                        
+                        fold_results = two_tower_tester.train_and_evaluate_fold(
+                            fold_num, train_idx, test_idx
+                        )
+                    else:
+                        fold_results = self.train_and_evaluate_fold(
+                            fold_num, train_idx, test_idx, model_name, model_class
+                        )
+                    
                     self.fold_results.append(fold_results)
                     
                     # Print fold results

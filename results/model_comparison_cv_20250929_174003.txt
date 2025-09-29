@@ -1,0 +1,38 @@
+MODEL COMPARISON CROSS-VALIDATION RESULTS
+==================================================
+
+Date: 2025-09-29 17:40:03
+Folds: 5
+Min Ratings per User: 20
+Dataset: data/XWines_Slim_150K_ratings.csv
+Split Method: Rating-based (not user-based)
+
+OVERALL COMPARISON:
+--------------------
+
+TWO TOWER MODEL:
+  Mean RMSE: 0.5509 ± 0.0234
+  Mean MAE: 0.4179 ± 0.0173
+  Total Predictions: 48400
+  Total Users: 9058
+  Valid Folds: 5
+  Mean Training RMSE: 0.5398 ± 0.0313
+
+
+PER-FOLD RESULTS:
+--------------------
+Two Tower - Fold 1: RMSE=0.5651, MAE=0.4402
+Baseline - Fold 1: RMSE=nan, MAE=nan
+NMF - Fold 1: RMSE=nan, MAE=nan
+Two Tower - Fold 2: RMSE=0.5265, MAE=0.4012
+Baseline - Fold 2: RMSE=nan, MAE=nan
+NMF - Fold 2: RMSE=nan, MAE=nan
+Two Tower - Fold 3: RMSE=0.5888, MAE=0.4371
+Baseline - Fold 3: RMSE=nan, MAE=nan
+NMF - Fold 3: RMSE=nan, MAE=nan
+Two Tower - Fold 4: RMSE=0.5297, MAE=0.4011
+Baseline - Fold 4: RMSE=nan, MAE=nan
+NMF - Fold 4: RMSE=nan, MAE=nan
+Two Tower - Fold 5: RMSE=0.5443, MAE=0.4097
+Baseline - Fold 5: RMSE=nan, MAE=nan
+NMF - Fold 5: RMSE=nan, MAE=nan
