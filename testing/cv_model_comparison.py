@@ -18,6 +18,9 @@ from sklearn.metrics import mean_squared_error, mean_absolute_error
 from src.two_tower_recommender import TwoTowerRecommender
 from src.baseline_model import BaselineRecommender
 from src.nmf_recommender import NMFRecommender
+from src.ncf_recommender import NCFRecommender
+from src.hybrid_deepfm_recommender import HybridDeepFMRecommender
+from src.deepfm_recommender import DeepFMRecommender
 import warnings
 warnings.filterwarnings('ignore')
 
@@ -114,6 +117,12 @@ class CVModelComparison:
                 return self._train_baseline_model(train_ratings, test_ratings, fold_num)
             elif model_name == 'NMF':
                 return self._train_nmf_model(train_ratings, test_ratings, fold_num)
+            elif model_name == 'Hybrid DeepFM':
+                return self._train_hybrid_deepfm_model(train_ratings, test_ratings, fold_num)
+            elif model_name == 'DeepFM':
+                return self._train_deepfm_model(train_ratings, test_ratings, fold_num)
+            elif model_name == 'NCF':
+                return self._train_ncf_model(train_ratings, test_ratings, fold_num)
             else:
                 raise ValueError(f"Unknown model: {model_name}")
                 
@@ -235,6 +244,24 @@ class CVModelComparison:
         
         return fold_results
     
+    def _train_hybrid_deepfm_model(self, train_ratings, test_ratings, fold_num):
+        return None
+    
+    def _train_deepfm_model(self, train_ratings, test_ratings, fold_num):
+        return None
+    
+    def _train_ncf_model(self, train_ratings, test_ratings, fold_num):    
+        return None
+        
+    def _evaluate_hybrid_deepfm_model(self, recommender, test_ratings):
+        return None
+        
+    def _evaluate_deepfm_model(self, recommender, test_ratings):
+        return None
+        
+    def _evaluate_ncf_model(self, recommender, test_ratings):
+        return None
+        
     def _evaluate_two_tower_model(self, recommender, test_ratings):
         """Evaluate Two Tower Model on test data."""
         all_predictions = []

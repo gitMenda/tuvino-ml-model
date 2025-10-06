@@ -18,7 +18,6 @@ import gc
 from datetime import datetime
 from sklearn.model_selection import KFold
 from sklearn.metrics import mean_squared_error, mean_absolute_error
-from lightfm_hybrid_recommender import LightFMHybridWineRecommender
 from cv_tree_deepfm_test import CVTreeDeepFMRecommender
 from cv_real_deepfm_test import CVRealDeepFMRecommender
 from cv_fixed_deepfm_test import CVFixedDeepFMRecommender
@@ -265,7 +264,6 @@ class CVRatingBasedTester:
             
             # Step 3: Define models
             models = {
-                'Hybrid': LightFMHybridWineRecommender,
                 'Tree DeepFM': CVTreeDeepFMRecommender,
                 'Real DeepFM': CVRealDeepFMRecommender,
                 'Fixed DeepFM': CVFixedDeepFMRecommender,

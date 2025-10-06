@@ -1,0 +1,79 @@
+COMPREHENSIVE NCF MODEL CROSS-VALIDATION RESULTS
+============================================================
+
+Date: 2025-09-29 18:53:04
+Folds: 5
+Dataset: data/XWines_Slim_150K_ratings.csv
+Split Method: Rating-based (not user-based)
+
+RESULTS BY USER ACTIVITY LEVEL:
+----------------------------------------
+
+ALL USERS:
+  Mean RMSE: 0.4993 ± 0.0034
+  Mean MAE: 0.3680 ± 0.0015
+  Total Predictions: 149716
+  Total Users: 48026
+  Valid Folds: 5
+  Mean Training Epochs: 15.0 ± 0.0
+
+USERS WITH <10 RATINGS:
+  Mean RMSE: 0.6878 ± 0.0141
+  Mean MAE: 0.5314 ± 0.0164
+  Total Predictions: 15572
+  Total Users: 8201
+  Valid Folds: 5
+  Mean Training Epochs: 15.0 ± 0.0
+
+USERS WITH >=10 RATINGS:
+  Mean RMSE: 0.4839 ± 0.0064
+  Mean MAE: 0.3571 ± 0.0048
+  Total Predictions: 133978
+  Total Users: 39913
+  Valid Folds: 5
+  Mean Training Epochs: 15.0 ± 0.0
+
+USERS WITH >=20 RATINGS:
+  Mean RMSE: 0.4604 ± 0.0101
+  Mean MAE: 0.3380 ± 0.0048
+  Total Predictions: 48322
+  Total Users: 9058
+  Valid Folds: 5
+  Mean Training Epochs: 15.0 ± 0.0
+
+USERS WITH >=30 RATINGS:
+  Mean RMSE: 0.6314 ± 0.0411
+  Mean MAE: 0.5013 ± 0.0422
+  Total Predictions: 14224
+  Total Users: 1969
+  Valid Folds: 5
+  Mean Training Epochs: 15.0 ± 0.0
+
+
+PER-FOLD RESULTS:
+--------------------
+All users - Fold 1: RMSE=0.4966, MAE=0.3651
+All users - Fold 2: RMSE=0.5031, MAE=0.3681
+All users - Fold 3: RMSE=0.4994, MAE=0.3692
+All users - Fold 4: RMSE=0.5030, MAE=0.3693
+All users - Fold 5: RMSE=0.4946, MAE=0.3681
+Users with <10 ratings - Fold 1: RMSE=0.6633, MAE=0.5155
+Users with <10 ratings - Fold 2: RMSE=0.6898, MAE=0.5400
+Users with <10 ratings - Fold 3: RMSE=0.6847, MAE=0.5132
+Users with <10 ratings - Fold 4: RMSE=0.7055, MAE=0.5575
+Users with <10 ratings - Fold 5: RMSE=0.6957, MAE=0.5309
+Users with >=10 ratings - Fold 1: RMSE=0.4906, MAE=0.3617
+Users with >=10 ratings - Fold 2: RMSE=0.4749, MAE=0.3507
+Users with >=10 ratings - Fold 3: RMSE=0.4779, MAE=0.3521
+Users with >=10 ratings - Fold 4: RMSE=0.4899, MAE=0.3587
+Users with >=10 ratings - Fold 5: RMSE=0.4864, MAE=0.3623
+Users with >=20 ratings - Fold 1: RMSE=0.4675, MAE=0.3407
+Users with >=20 ratings - Fold 2: RMSE=0.4598, MAE=0.3371
+Users with >=20 ratings - Fold 3: RMSE=0.4549, MAE=0.3334
+Users with >=20 ratings - Fold 4: RMSE=0.4453, MAE=0.3330
+Users with >=20 ratings - Fold 5: RMSE=0.4744, MAE=0.3459
+Users with >=30 ratings - Fold 1: RMSE=0.6401, MAE=0.5169
+Users with >=30 ratings - Fold 2: RMSE=0.6895, MAE=0.5591
+Users with >=30 ratings - Fold 3: RMSE=0.5902, MAE=0.4606
+Users with >=30 ratings - Fold 4: RMSE=0.6570, MAE=0.5244
+Users with >=30 ratings - Fold 5: RMSE=0.5800, MAE=0.4454

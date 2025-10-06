@@ -1,0 +1,11 @@
+COMPREHENSIVE NCF MODEL CROSS-VALIDATION RESULTS - FULL DATASET
+======================================================================
+
+Date: 2025-09-29 22:01:36
+Folds: 5
+Dataset: data/XWines_Subset_1M_ratings.csv
+Split Method: User-based cross-validation
+Training: 80% of users, Testing: 20% of users
+
+OVERALL RESULTS:
+--------------------
