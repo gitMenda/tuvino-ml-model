@@ -1,0 +1,31 @@
+{
+  "hyperparameters": {
+    "embedding_size": 64,
+    "hidden_units_1": 192,
+    "hidden_units_2": 64,
+    "hidden_units_3": 64,
+    "dropout_rate": 0.2,
+    "learning_rate": 0.0013353819088790589,
+    "batch_norm": false
+  },
+  "test_metrics": {
+    "rmse": 0.4826434290044485,
+    "mae": 0.3570689535061518,
+    "user_rmse": 0.415398565227866,
+    "user_mae": 0.36788087622345883
+  },
+  "training_history": {
+    "epochs_trained": 13,
+    "final_train_loss": 0.11492026597261429,
+    "final_val_loss": 0.2670198976993561,
+    "final_train_mae": 0.2666093111038208,
+    "final_val_mae": 0.3801349699497223
+  },
+  "data_info": {
+    "total_samples": 150000,
+    "train_samples": 120000,
+    "test_samples": 30000,
+    "n_users": 10561,
+    "n_items": 1007
+  }
+}

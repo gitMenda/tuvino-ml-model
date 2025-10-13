@@ -1,0 +1,24 @@
+NCF Hyperparameter Tuning Results
+==================================================
+
+Best Trial: 1
+Best RMSE: 0.5212
+Best Parameters:
+  embedding_size: 160
+  hidden_units_1: 128
+  hidden_units_2: 224
+  hidden_units_3: 16
+  dropout_rate: 0.4
+  learning_rate: 0.0005
+  batch_norm: False
+
+Best Trial Metrics:
+  Average RMSE: 0.5212
+  Average MAE: 0.3993
+  Average UserRMSE: 0.4920
+  Average UserMAE: 0.4141
+
+All Trials Summary:
+------------------------------
+Trial 1: RMSE=0.5212, MAE=0.3993, UserRMSE=0.4920, UserMAE=0.4141
+Trial 2: RMSE=0.5242, MAE=0.4028, UserRMSE=0.4950, UserMAE=0.4180

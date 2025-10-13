@@ -1,0 +1,38 @@
+[
+  {
+    "trial": 1,
+    "params": {
+      "embedding_size": 160,
+      "hidden_units_1": 128,
+      "hidden_units_2": 224,
+      "hidden_units_3": 16,
+      "dropout_rate": 0.4,
+      "learning_rate": 0.0005,
+      "batch_norm": false
+    },
+    "metrics": {
+      "rmse": 0.5212475376329877,
+      "mae": 0.3992584345984459,
+      "user_rmse": 0.4919501314626301,
+      "user_mae": 0.414107922936108
+    }
+  },
+  {
+    "trial": 2,
+    "params": {
+      "embedding_size": 256,
+      "hidden_units_1": 256,
+      "hidden_units_2": 32,
+      "hidden_units_3": 112,
+      "dropout_rate": 0.2,
+      "learning_rate": 0.0002,
+      "batch_norm": false
+    },
+    "metrics": {
+      "rmse": 0.5242064681764352,
+      "mae": 0.402754236360391,
+      "user_rmse": 0.49502816060062094,
+      "user_mae": 0.4179848081547023
+    }
+  }
+]
