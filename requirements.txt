@@ -12,3 +12,4 @@ torchvision>=0.15.0
 LibRecommender>=1.0.0
 tensorflow>=2.15.0
 optuna>=3.0.0
+optuna-integration[tfkeras]>=3.0.0

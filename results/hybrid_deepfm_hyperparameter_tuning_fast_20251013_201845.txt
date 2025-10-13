@@ -1,0 +1,77 @@
+Fast Hybrid DeepFM Hyperparameter Tuning Results
+============================================================
+
+Subsample Fraction: 0.3
+Total Trials: 50
+Pruned Trials: 0
+
+Best Trial: 0
+Best RMSE: 10.0000
+Best Parameters:
+  embed_size: 64
+  hidden_units_1: 256
+  hidden_units_2: 96
+  hidden_units_3: 48
+  learning_rate: 0.00018410729205738696
+  dropout_rate: 0.1
+  use_bn: False
+
+Best Trial Metrics:
+  RMSE: 10.0000
+  MAE: 8.0000
+  UserRMSE: 10.0000
+  UserMAE: 8.0000
+  Epochs Trained: 15
+
+All Trials Summary:
+------------------------------
+Trial 0: RMSE=10.0000, MAE=8.0000, UserRMSE=10.0000, Epochs=15
+Trial 1: RMSE=10.0000, MAE=8.0000, UserRMSE=10.0000, Epochs=15
+Trial 2: RMSE=10.0000, MAE=8.0000, UserRMSE=10.0000, Epochs=15
+Trial 3: RMSE=10.0000, MAE=8.0000, UserRMSE=10.0000, Epochs=15
+Trial 4: RMSE=10.0000, MAE=8.0000, UserRMSE=10.0000, Epochs=15
+Trial 5: RMSE=10.0000, MAE=8.0000, UserRMSE=10.0000, Epochs=15
+Trial 6: RMSE=10.0000, MAE=8.0000, UserRMSE=10.0000, Epochs=15
+Trial 7: RMSE=10.0000, MAE=8.0000, UserRMSE=10.0000, Epochs=15
+Trial 8: RMSE=10.0000, MAE=8.0000, UserRMSE=10.0000, Epochs=15
+Trial 9: RMSE=10.0000, MAE=8.0000, UserRMSE=10.0000, Epochs=15
+Trial 10: RMSE=10.0000, MAE=8.0000, UserRMSE=10.0000, Epochs=15
+Trial 11: RMSE=10.0000, MAE=8.0000, UserRMSE=10.0000, Epochs=15
+Trial 12: RMSE=10.0000, MAE=8.0000, UserRMSE=10.0000, Epochs=15
+Trial 13: RMSE=10.0000, MAE=8.0000, UserRMSE=10.0000, Epochs=15
+Trial 14: RMSE=10.0000, MAE=8.0000, UserRMSE=10.0000, Epochs=15
+Trial 15: RMSE=10.0000, MAE=8.0000, UserRMSE=10.0000, Epochs=15
+Trial 16: RMSE=10.0000, MAE=8.0000, UserRMSE=10.0000, Epochs=15
+Trial 17: RMSE=10.0000, MAE=8.0000, UserRMSE=10.0000, Epochs=15
+Trial 18: RMSE=10.0000, MAE=8.0000, UserRMSE=10.0000, Epochs=15
+Trial 19: RMSE=10.0000, MAE=8.0000, UserRMSE=10.0000, Epochs=15
+Trial 20: RMSE=10.0000, MAE=8.0000, UserRMSE=10.0000, Epochs=15
+Trial 21: RMSE=10.0000, MAE=8.0000, UserRMSE=10.0000, Epochs=15
+Trial 22: RMSE=10.0000, MAE=8.0000, UserRMSE=10.0000, Epochs=15
+Trial 23: RMSE=10.0000, MAE=8.0000, UserRMSE=10.0000, Epochs=15
+Trial 24: RMSE=10.0000, MAE=8.0000, UserRMSE=10.0000, Epochs=15
+Trial 25: RMSE=10.0000, MAE=8.0000, UserRMSE=10.0000, Epochs=15
+Trial 26: RMSE=10.0000, MAE=8.0000, UserRMSE=10.0000, Epochs=15
+Trial 27: RMSE=10.0000, MAE=8.0000, UserRMSE=10.0000, Epochs=15
+Trial 28: RMSE=10.0000, MAE=8.0000, UserRMSE=10.0000, Epochs=15
+Trial 29: RMSE=10.0000, MAE=8.0000, UserRMSE=10.0000, Epochs=15
+Trial 30: RMSE=10.0000, MAE=8.0000, UserRMSE=10.0000, Epochs=15
+Trial 31: RMSE=10.0000, MAE=8.0000, UserRMSE=10.0000, Epochs=15
+Trial 32: RMSE=10.0000, MAE=8.0000, UserRMSE=10.0000, Epochs=15
+Trial 33: RMSE=10.0000, MAE=8.0000, UserRMSE=10.0000, Epochs=15
+Trial 34: RMSE=10.0000, MAE=8.0000, UserRMSE=10.0000, Epochs=15
+Trial 35: RMSE=10.0000, MAE=8.0000, UserRMSE=10.0000, Epochs=15
+Trial 36: RMSE=10.0000, MAE=8.0000, UserRMSE=10.0000, Epochs=15
+Trial 37: RMSE=10.0000, MAE=8.0000, UserRMSE=10.0000, Epochs=15
+Trial 38: RMSE=10.0000, MAE=8.0000, UserRMSE=10.0000, Epochs=15
+Trial 39: RMSE=10.0000, MAE=8.0000, UserRMSE=10.0000, Epochs=15
+Trial 40: RMSE=10.0000, MAE=8.0000, UserRMSE=10.0000, Epochs=15
+Trial 41: RMSE=10.0000, MAE=8.0000, UserRMSE=10.0000, Epochs=15
+Trial 42: RMSE=10.0000, MAE=8.0000, UserRMSE=10.0000, Epochs=15
+Trial 43: RMSE=10.0000, MAE=8.0000, UserRMSE=10.0000, Epochs=15
+Trial 44: RMSE=10.0000, MAE=8.0000, UserRMSE=10.0000, Epochs=15
+Trial 45: RMSE=10.0000, MAE=8.0000, UserRMSE=10.0000, Epochs=15
+Trial 46: RMSE=10.0000, MAE=8.0000, UserRMSE=10.0000, Epochs=15
+Trial 47: RMSE=10.0000, MAE=8.0000, UserRMSE=10.0000, Epochs=15
+Trial 48: RMSE=10.0000, MAE=8.0000, UserRMSE=10.0000, Epochs=15
+Trial 49: RMSE=10.0000, MAE=8.0000, UserRMSE=10.0000, Epochs=15
