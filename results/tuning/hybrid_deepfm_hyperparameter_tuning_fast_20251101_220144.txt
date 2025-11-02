@@ -1,0 +1,75 @@
+Fast Hybrid DeepFM Hyperparameter Tuning Results
+============================================================
+
+Subsample Fraction: 0.3
+Total Trials: 50
+Pruned Trials: 0
+
+Best Trial: 29
+Best RMSE: 0.5323
+Best Parameters:
+  embed_size: 64
+  hidden_units_1: 256
+  hidden_units_2: 96
+  hidden_units_3: 48
+  learning_rate: 0.0001829860262066825
+
+Best Trial Metrics:
+  RMSE: 0.5323
+  MAE: 0.3869
+  UserRMSE: 0.5323
+  UserMAE: 0.3869
+  Epochs Trained: 15
+
+All Trials Summary:
+------------------------------
+Trial 0: RMSE=0.5389, MAE=0.3918, UserRMSE=0.5389, Epochs=15
+Trial 1: RMSE=0.5880, MAE=0.4384, UserRMSE=0.5880, Epochs=15
+Trial 2: RMSE=0.5427, MAE=0.3962, UserRMSE=0.5427, Epochs=15
+Trial 3: RMSE=0.5378, MAE=0.3909, UserRMSE=0.5378, Epochs=15
+Trial 4: RMSE=0.5549, MAE=0.4107, UserRMSE=0.5549, Epochs=15
+Trial 5: RMSE=0.5345, MAE=0.3882, UserRMSE=0.5345, Epochs=15
+Trial 6: RMSE=0.5588, MAE=0.4127, UserRMSE=0.5588, Epochs=15
+Trial 7: RMSE=0.5493, MAE=0.4015, UserRMSE=0.5493, Epochs=15
+Trial 8: RMSE=0.5348, MAE=0.3884, UserRMSE=0.5348, Epochs=15
+Trial 9: RMSE=0.5353, MAE=0.3885, UserRMSE=0.5353, Epochs=15
+Trial 10: RMSE=0.5339, MAE=0.3879, UserRMSE=0.5339, Epochs=15
+Trial 11: RMSE=0.5334, MAE=0.3886, UserRMSE=0.5334, Epochs=15
+Trial 12: RMSE=0.5353, MAE=0.3891, UserRMSE=0.5353, Epochs=15
+Trial 13: RMSE=0.5805, MAE=0.4315, UserRMSE=0.5805, Epochs=15
+Trial 14: RMSE=0.5353, MAE=0.3890, UserRMSE=0.5353, Epochs=15
+Trial 15: RMSE=0.5358, MAE=0.3894, UserRMSE=0.5358, Epochs=15
+Trial 16: RMSE=0.5775, MAE=0.4277, UserRMSE=0.5775, Epochs=15
+Trial 17: RMSE=0.5506, MAE=0.4077, UserRMSE=0.5506, Epochs=15
+Trial 18: RMSE=0.5360, MAE=0.3895, UserRMSE=0.5360, Epochs=15
+Trial 19: RMSE=0.5394, MAE=0.3922, UserRMSE=0.5394, Epochs=15
+Trial 20: RMSE=0.5826, MAE=0.4320, UserRMSE=0.5826, Epochs=15
+Trial 21: RMSE=0.5362, MAE=0.3890, UserRMSE=0.5362, Epochs=15
+Trial 22: RMSE=0.5334, MAE=0.3878, UserRMSE=0.5334, Epochs=15
+Trial 23: RMSE=0.5415, MAE=0.3939, UserRMSE=0.5415, Epochs=15
+Trial 24: RMSE=0.5354, MAE=0.3890, UserRMSE=0.5354, Epochs=15
+Trial 25: RMSE=0.5684, MAE=0.4206, UserRMSE=0.5684, Epochs=15
+Trial 26: RMSE=0.5532, MAE=0.4085, UserRMSE=0.5532, Epochs=15
+Trial 27: RMSE=0.5359, MAE=0.3890, UserRMSE=0.5359, Epochs=15
+Trial 28: RMSE=0.5360, MAE=0.3898, UserRMSE=0.5360, Epochs=15
+Trial 29: RMSE=0.5323, MAE=0.3869, UserRMSE=0.5323, Epochs=15
+Trial 30: RMSE=0.5363, MAE=0.3894, UserRMSE=0.5363, Epochs=15
+Trial 31: RMSE=0.5360, MAE=0.3893, UserRMSE=0.5360, Epochs=15
+Trial 32: RMSE=0.5329, MAE=0.3870, UserRMSE=0.5329, Epochs=15
+Trial 33: RMSE=0.5481, MAE=0.3998, UserRMSE=0.5481, Epochs=15
+Trial 34: RMSE=0.5341, MAE=0.3881, UserRMSE=0.5341, Epochs=15
+Trial 35: RMSE=0.5363, MAE=0.3898, UserRMSE=0.5363, Epochs=15
+Trial 36: RMSE=0.5708, MAE=0.4226, UserRMSE=0.5708, Epochs=15
+Trial 37: RMSE=0.5368, MAE=0.3896, UserRMSE=0.5368, Epochs=15
+Trial 38: RMSE=0.5383, MAE=0.3929, UserRMSE=0.5383, Epochs=15
+Trial 39: RMSE=0.5345, MAE=0.3880, UserRMSE=0.5345, Epochs=15
+Trial 40: RMSE=0.5354, MAE=0.3892, UserRMSE=0.5354, Epochs=15
+Trial 41: RMSE=0.5346, MAE=0.3883, UserRMSE=0.5346, Epochs=15
+Trial 42: RMSE=0.5370, MAE=0.3903, UserRMSE=0.5370, Epochs=15
+Trial 43: RMSE=0.5351, MAE=0.3886, UserRMSE=0.5351, Epochs=15
+Trial 44: RMSE=0.5349, MAE=0.3889, UserRMSE=0.5349, Epochs=15
+Trial 45: RMSE=0.5629, MAE=0.4186, UserRMSE=0.5629, Epochs=15
+Trial 46: RMSE=0.5352, MAE=0.3884, UserRMSE=0.5352, Epochs=15
+Trial 47: RMSE=0.5348, MAE=0.3883, UserRMSE=0.5348, Epochs=15
+Trial 48: RMSE=0.5437, MAE=0.3965, UserRMSE=0.5437, Epochs=15
+Trial 49: RMSE=0.5357, MAE=0.3904, UserRMSE=0.5357, Epochs=15

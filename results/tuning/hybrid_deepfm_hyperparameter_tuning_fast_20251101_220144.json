@@ -1,0 +1,972 @@
+{
+  "best_trial": {
+    "number": 29,
+    "value": 0.5323331975107057,
+    "params": {
+      "embed_size": 64,
+      "hidden_units_1": 256,
+      "hidden_units_2": 96,
+      "hidden_units_3": 48,
+      "learning_rate": 0.0001829860262066825
+    },
+    "user_attrs": {
+      "rmse": 0.5323331975107057,
+      "mae": 0.3868751697275374,
+      "user_rmse": 0.5323331975107057,
+      "user_mae": 0.3868751697275374,
+      "epochs_trained": 15
+    }
+  },
+  "all_trials": [
+    {
+      "number": 0,
+      "value": 0.538882574151396,
+      "params": {
+        "embed_size": 64,
+        "hidden_units_1": 256,
+        "hidden_units_2": 96,
+        "hidden_units_3": 48,
+        "learning_rate": 0.00018410729205738696
+      },
+      "user_attrs": {
+        "rmse": 0.538882574151396,
+        "mae": 0.3918138372368283,
+        "user_rmse": 0.538882574151396,
+        "user_mae": 0.3918138372368283,
+        "epochs_trained": 15
+      },
+      "state": "COMPLETE"
+    },
+    {
+      "number": 1,
+      "value": 0.5880471180924148,
+      "params": {
+        "embed_size": 32,
+        "hidden_units_1": 64,
+        "hidden_units_2": 128,
+        "hidden_units_3": 48,
+        "learning_rate": 0.0015958573588141277
+      },
+      "user_attrs": {
+        "rmse": 0.5880471180924148,
+        "mae": 0.438396657983462,
+        "user_rmse": 0.5880471180924148,
+        "user_mae": 0.438396657983462,
+        "epochs_trained": 15
+      },
+      "state": "COMPLETE"
+    },
+    {
+      "number": 2,
+      "value": 0.5427215546052884,
+      "params": {
+        "embed_size": 32,
+        "hidden_units_1": 256,
+        "hidden_units_2": 128,
+        "hidden_units_3": 16,
+        "learning_rate": 0.00020366442026830908
+      },
+      "user_attrs": {
+        "rmse": 0.5427215546052884,
+        "mae": 0.39622906476921504,
+        "user_rmse": 0.5427215546052884,
+        "user_mae": 0.39622906476921504,
+        "epochs_trained": 15
+      },
+      "state": "COMPLETE"
+    },
+    {
+      "number": 3,
+      "value": 0.537849795499702,
+      "params": {
+        "embed_size": 32,
+        "hidden_units_1": 128,
+        "hidden_units_2": 96,
+        "hidden_units_3": 32,
+        "learning_rate": 0.0003124565071260876
+      },
+      "user_attrs": {
+        "rmse": 0.537849795499702,
+        "mae": 0.39094699437088437,
+        "user_rmse": 0.537849795499702,
+        "user_mae": 0.39094699437088437,
+        "epochs_trained": 15
+      },
+      "state": "COMPLETE"
+    },
+    {
+      "number": 4,
+      "value": 0.5548840031665626,
+      "params": {
+        "embed_size": 96,
+        "hidden_units_1": 64,
+        "hidden_units_2": 64,
+        "hidden_units_3": 32,
+        "learning_rate": 0.0005954553793888993
+      },
+      "user_attrs": {
+        "rmse": 0.5548840031665626,
+        "mae": 0.4106555294063356,
+        "user_rmse": 0.5548840031665626,
+        "user_mae": 0.4106555294063356,
+        "epochs_trained": 15
+      },
+      "state": "COMPLETE"
+    },
+    {
+      "number": 5,
+      "value": 0.5345244325728713,
+      "params": {
+        "embed_size": 128,
+        "hidden_units_1": 64,
+        "hidden_units_2": 96,
+        "hidden_units_3": 48,
+        "learning_rate": 0.00011992724522955161
+      },
+      "user_attrs": {
+        "rmse": 0.5345244325728713,
+        "mae": 0.38820100090238785,
+        "user_rmse": 0.5345244325728713,
+        "user_mae": 0.38820100090238785,
+        "epochs_trained": 15
+      },
+      "state": "COMPLETE"
+    },
+    {
+      "number": 6,
+      "value": 0.5588358440111626,
+      "params": {
+        "embed_size": 96,
+        "hidden_units_1": 64,
+        "hidden_units_2": 32,
+        "hidden_units_3": 64,
+        "learning_rate": 0.0043709904681305065
+      },
+      "user_attrs": {
+        "rmse": 0.5588358440111626,
+        "mae": 0.41270859678586325,
+        "user_rmse": 0.5588358440111626,
+        "user_mae": 0.41270859678586325,
+        "epochs_trained": 15
+      },
+      "state": "COMPLETE"
+    },
+    {
+      "number": 7,
+      "value": 0.549291813176548,
+      "params": {
+        "embed_size": 128,
+        "hidden_units_1": 128,
+        "hidden_units_2": 32,
+        "hidden_units_3": 48,
+        "learning_rate": 0.0005595074635794797
+      },
+      "user_attrs": {
+        "rmse": 0.549291813176548,
+        "mae": 0.4014748400317298,
+        "user_rmse": 0.549291813176548,
+        "user_mae": 0.4014748400317298,
+        "epochs_trained": 15
+      },
+      "state": "COMPLETE"
+    },
+    {
+      "number": 8,
+      "value": 0.534796524812848,
+      "params": {
+        "embed_size": 32,
+        "hidden_units_1": 128,
+        "hidden_units_2": 32,
+        "hidden_units_3": 64,
+        "learning_rate": 0.00027520696850790545
+      },
+      "user_attrs": {
+        "rmse": 0.534796524812848,
+        "mae": 0.38844472930166457,
+        "user_rmse": 0.534796524812848,
+        "user_mae": 0.38844472930166457,
+        "epochs_trained": 15
+      },
+      "state": "COMPLETE"
+    },
+    {
+      "number": 9,
+      "value": 0.5353171237330574,
+      "params": {
+        "embed_size": 96,
+        "hidden_units_1": 128,
+        "hidden_units_2": 96,
+        "hidden_units_3": 48,
+        "learning_rate": 0.0002060924941320236
+      },
+      "user_attrs": {
+        "rmse": 0.5353171237330574,
+        "mae": 0.3884694338109758,
+        "user_rmse": 0.5353171237330574,
+        "user_mae": 0.3884694338109758,
+        "epochs_trained": 15
+      },
+      "state": "COMPLETE"
+    },
+    {
+      "number": 10,
+      "value": 0.533877549238476,
+      "params": {
+        "embed_size": 128,
+        "hidden_units_1": 192,
+        "hidden_units_2": 64,
+        "hidden_units_3": 16,
+        "learning_rate": 0.00010584197737476567
+      },
+      "user_attrs": {
+        "rmse": 0.533877549238476,
+        "mae": 0.3879359666638904,
+        "user_rmse": 0.533877549238476,
+        "user_mae": 0.3879359666638904,
+        "epochs_trained": 15
+      },
+      "state": "COMPLETE"
+    },
+    {
+      "number": 11,
+      "value": 0.5334130168691708,
+      "params": {
+        "embed_size": 128,
+        "hidden_units_1": 192,
+        "hidden_units_2": 64,
+        "hidden_units_3": 16,
+        "learning_rate": 0.00010146854245720697
+      },
+      "user_attrs": {
+        "rmse": 0.5334130168691708,
+        "mae": 0.38856868716080983,
+        "user_rmse": 0.5334130168691708,
+        "user_mae": 0.38856868716080983,
+        "epochs_trained": 15
+      },
+      "state": "COMPLETE"
+    },
+    {
+      "number": 12,
+      "value": 0.5353035189665881,
+      "params": {
+        "embed_size": 128,
+        "hidden_units_1": 192,
+        "hidden_units_2": 64,
+        "hidden_units_3": 16,
+        "learning_rate": 0.00010664077612197354
+      },
+      "user_attrs": {
+        "rmse": 0.5353035189665881,
+        "mae": 0.38908335121472676,
+        "user_rmse": 0.5353035189665881,
+        "user_mae": 0.38908335121472676,
+        "epochs_trained": 15
+      },
+      "state": "COMPLETE"
+    },
+    {
+      "number": 13,
+      "value": 0.5805023977893432,
+      "params": {
+        "embed_size": 128,
+        "hidden_units_1": 192,
+        "hidden_units_2": 64,
+        "hidden_units_3": 16,
+        "learning_rate": 0.0012510962428269273
+      },
+      "user_attrs": {
+        "rmse": 0.5805023977893432,
+        "mae": 0.4314616266886393,
+        "user_rmse": 0.5805023977893432,
+        "user_mae": 0.4314616266886393,
+        "epochs_trained": 15
+      },
+      "state": "COMPLETE"
+    },
+    {
+      "number": 14,
+      "value": 0.5352787302386546,
+      "params": {
+        "embed_size": 64,
+        "hidden_units_1": 192,
+        "hidden_units_2": 64,
+        "hidden_units_3": 32,
+        "learning_rate": 0.00010583857563027536
+      },
+      "user_attrs": {
+        "rmse": 0.5352787302386546,
+        "mae": 0.3890427651935153,
+        "user_rmse": 0.5352787302386546,
+        "user_mae": 0.3890427651935153,
+        "epochs_trained": 15
+      },
+      "state": "COMPLETE"
+    },
+    {
+      "number": 15,
+      "value": 0.535811430566931,
+      "params": {
+        "embed_size": 96,
+        "hidden_units_1": 192,
+        "hidden_units_2": 64,
+        "hidden_units_3": 16,
+        "learning_rate": 0.00035293218621970483
+      },
+      "user_attrs": {
+        "rmse": 0.535811430566931,
+        "mae": 0.3894034625954098,
+        "user_rmse": 0.535811430566931,
+        "user_mae": 0.3894034625954098,
+        "epochs_trained": 15
+      },
+      "state": "COMPLETE"
+    },
+    {
+      "number": 16,
+      "value": 0.5774744804508565,
+      "params": {
+        "embed_size": 128,
+        "hidden_units_1": 256,
+        "hidden_units_2": 32,
+        "hidden_units_3": 16,
+        "learning_rate": 0.0013574979382809577
+      },
+      "user_attrs": {
+        "rmse": 0.5774744804508565,
+        "mae": 0.42767805400159625,
+        "user_rmse": 0.5774744804508565,
+        "user_mae": 0.42767805400159625,
+        "epochs_trained": 15
+      },
+      "state": "COMPLETE"
+    },
+    {
+      "number": 17,
+      "value": 0.5505777223639129,
+      "params": {
+        "embed_size": 128,
+        "hidden_units_1": 192,
+        "hidden_units_2": 64,
+        "hidden_units_3": 32,
+        "learning_rate": 0.004922695681401984
+      },
+      "user_attrs": {
+        "rmse": 0.5505777223639129,
+        "mae": 0.4076829561657376,
+        "user_rmse": 0.5505777223639129,
+        "user_mae": 0.4076829561657376,
+        "epochs_trained": 15
+      },
+      "state": "COMPLETE"
+    },
+    {
+      "number": 18,
+      "value": 0.535964181255514,
+      "params": {
+        "embed_size": 64,
+        "hidden_units_1": 256,
+        "hidden_units_2": 96,
+        "hidden_units_3": 16,
+        "learning_rate": 0.00015605466360365256
+      },
+      "user_attrs": {
+        "rmse": 0.535964181255514,
+        "mae": 0.38945573012034096,
+        "user_rmse": 0.535964181255514,
+        "user_mae": 0.38945573012034096,
+        "epochs_trained": 15
+      },
+      "state": "COMPLETE"
+    },
+    {
+      "number": 19,
+      "value": 0.5394380467923815,
+      "params": {
+        "embed_size": 96,
+        "hidden_units_1": 192,
+        "hidden_units_2": 32,
+        "hidden_units_3": 32,
+        "learning_rate": 0.0003955712803887442
+      },
+      "user_attrs": {
+        "rmse": 0.5394380467923815,
+        "mae": 0.3921629326740901,
+        "user_rmse": 0.5394380467923815,
+        "user_mae": 0.3921629326740901,
+        "epochs_trained": 15
+      },
+      "state": "COMPLETE"
+    },
+    {
+      "number": 20,
+      "value": 0.5825612724098269,
+      "params": {
+        "embed_size": 128,
+        "hidden_units_1": 128,
+        "hidden_units_2": 64,
+        "hidden_units_3": 16,
+        "learning_rate": 0.0009428599023724794
+      },
+      "user_attrs": {
+        "rmse": 0.5825612724098269,
+        "mae": 0.43196463433901466,
+        "user_rmse": 0.5825612724098269,
+        "user_mae": 0.43196463433901466,
+        "epochs_trained": 15
+      },
+      "state": "COMPLETE"
+    },
+    {
+      "number": 21,
+      "value": 0.5362220172190615,
+      "params": {
+        "embed_size": 128,
+        "hidden_units_1": 192,
+        "hidden_units_2": 96,
+        "hidden_units_3": 64,
+        "learning_rate": 0.00013317730152623917
+      },
+      "user_attrs": {
+        "rmse": 0.5362220172190615,
+        "mae": 0.3890236155456967,
+        "user_rmse": 0.5362220172190615,
+        "user_mae": 0.3890236155456967,
+        "epochs_trained": 15
+      },
+      "state": "COMPLETE"
+    },
+    {
+      "number": 22,
+      "value": 0.5333685637172294,
+      "params": {
+        "embed_size": 128,
+        "hidden_units_1": 64,
+        "hidden_units_2": 128,
+        "hidden_units_3": 48,
+        "learning_rate": 0.00010083149605700477
+      },
+      "user_attrs": {
+        "rmse": 0.5333685637172294,
+        "mae": 0.38778769391112855,
+        "user_rmse": 0.5333685637172294,
+        "user_mae": 0.38778769391112855,
+        "epochs_trained": 15
+      },
+      "state": "COMPLETE"
+    },
+    {
+      "number": 23,
+      "value": 0.5414512520897443,
+      "params": {
+        "embed_size": 96,
+        "hidden_units_1": 128,
+        "hidden_units_2": 128,
+        "hidden_units_3": 32,
+        "learning_rate": 0.00023912092527814962
+      },
+      "user_attrs": {
+        "rmse": 0.5414512520897443,
+        "mae": 0.39391249712308246,
+        "user_rmse": 0.5414512520897443,
+        "user_mae": 0.39391249712308246,
+        "epochs_trained": 15
+      },
+      "state": "COMPLETE"
+    },
+    {
+      "number": 24,
+      "value": 0.5353866048818806,
+      "params": {
+        "embed_size": 128,
+        "hidden_units_1": 192,
+        "hidden_units_2": 128,
+        "hidden_units_3": 32,
+        "learning_rate": 0.00015259355101405718
+      },
+      "user_attrs": {
+        "rmse": 0.5353866048818806,
+        "mae": 0.38903916035758124,
+        "user_rmse": 0.5353866048818806,
+        "user_mae": 0.38903916035758124,
+        "epochs_trained": 15
+      },
+      "state": "COMPLETE"
+    },
+    {
+      "number": 25,
+      "value": 0.5684076450141788,
+      "params": {
+        "embed_size": 128,
+        "hidden_units_1": 256,
+        "hidden_units_2": 64,
+        "hidden_units_3": 48,
+        "learning_rate": 0.002229690582300753
+      },
+      "user_attrs": {
+        "rmse": 0.5684076450141788,
+        "mae": 0.4206187219487296,
+        "user_rmse": 0.5684076450141788,
+        "user_mae": 0.4206187219487296,
+        "epochs_trained": 15
+      },
+      "state": "COMPLETE"
+    },
+    {
+      "number": 26,
+      "value": 0.5532308190933779,
+      "params": {
+        "embed_size": 96,
+        "hidden_units_1": 128,
+        "hidden_units_2": 96,
+        "hidden_units_3": 16,
+        "learning_rate": 0.0004709459723182412
+      },
+      "user_attrs": {
+        "rmse": 0.5532308190933779,
+        "mae": 0.4085033790535397,
+        "user_rmse": 0.5532308190933779,
+        "user_mae": 0.4085033790535397,
+        "epochs_trained": 15
+      },
+      "state": "COMPLETE"
+    },
+    {
+      "number": 27,
+      "value": 0.5358828914433187,
+      "params": {
+        "embed_size": 128,
+        "hidden_units_1": 192,
+        "hidden_units_2": 64,
+        "hidden_units_3": 64,
+        "learning_rate": 0.0001523534332963782
+      },
+      "user_attrs": {
+        "rmse": 0.5358828914433187,
+        "mae": 0.38899151159657375,
+        "user_rmse": 0.5358828914433187,
+        "user_mae": 0.38899151159657375,
+        "epochs_trained": 15
+      },
+      "state": "COMPLETE"
+    },
+    {
+      "number": 28,
+      "value": 0.5360352490737867,
+      "params": {
+        "embed_size": 96,
+        "hidden_units_1": 64,
+        "hidden_units_2": 128,
+        "hidden_units_3": 32,
+        "learning_rate": 0.00010605242119436814
+      },
+      "user_attrs": {
+        "rmse": 0.5360352490737867,
+        "mae": 0.3898023815287484,
+        "user_rmse": 0.5360352490737867,
+        "user_mae": 0.3898023815287484,
+        "epochs_trained": 15
+      },
+      "state": "COMPLETE"
+    },
+    {
+      "number": 29,
+      "value": 0.5323331975107057,
+      "params": {
+        "embed_size": 64,
+        "hidden_units_1": 256,
+        "hidden_units_2": 96,
+        "hidden_units_3": 48,
+        "learning_rate": 0.0001829860262066825
+      },
+      "user_attrs": {
+        "rmse": 0.5323331975107057,
+        "mae": 0.3868751697275374,
+        "user_rmse": 0.5323331975107057,
+        "user_mae": 0.3868751697275374,
+        "epochs_trained": 15
+      },
+      "state": "COMPLETE"
+    },
+    {
+      "number": 30,
+      "value": 0.5363149098333589,
+      "params": {
+        "embed_size": 64,
+        "hidden_units_1": 256,
+        "hidden_units_2": 128,
+        "hidden_units_3": 48,
+        "learning_rate": 0.00018400642850854127
+      },
+      "user_attrs": {
+        "rmse": 0.5363149098333589,
+        "mae": 0.3893599158525467,
+        "user_rmse": 0.5363149098333589,
+        "user_mae": 0.3893599158525467,
+        "epochs_trained": 15
+      },
+      "state": "COMPLETE"
+    },
+    {
+      "number": 31,
+      "value": 0.5359784212450573,
+      "params": {
+        "embed_size": 64,
+        "hidden_units_1": 256,
+        "hidden_units_2": 96,
+        "hidden_units_3": 48,
+        "learning_rate": 0.00013446067166905174
+      },
+      "user_attrs": {
+        "rmse": 0.5359784212450573,
+        "mae": 0.38929280122121174,
+        "user_rmse": 0.5359784212450573,
+        "user_mae": 0.38929280122121174,
+        "epochs_trained": 15
+      },
+      "state": "COMPLETE"
+    },
+    {
+      "number": 32,
+      "value": 0.5328541036615148,
+      "params": {
+        "embed_size": 64,
+        "hidden_units_1": 256,
+        "hidden_units_2": 96,
+        "hidden_units_3": 48,
+        "learning_rate": 0.00018045924065648712
+      },
+      "user_attrs": {
+        "rmse": 0.5328541036615148,
+        "mae": 0.38700871466265785,
+        "user_rmse": 0.5328541036615148,
+        "user_mae": 0.38700871466265785,
+        "epochs_trained": 15
+      },
+      "state": "COMPLETE"
+    },
+    {
+      "number": 33,
+      "value": 0.5481081551668909,
+      "params": {
+        "embed_size": 64,
+        "hidden_units_1": 256,
+        "hidden_units_2": 96,
+        "hidden_units_3": 48,
+        "learning_rate": 0.00024793778354942824
+      },
+      "user_attrs": {
+        "rmse": 0.5481081551668909,
+        "mae": 0.39979555564456515,
+        "user_rmse": 0.5481081551668909,
+        "user_mae": 0.39979555564456515,
+        "epochs_trained": 15
+      },
+      "state": "COMPLETE"
+    },
+    {
+      "number": 34,
+      "value": 0.5341011823246988,
+      "params": {
+        "embed_size": 64,
+        "hidden_units_1": 256,
+        "hidden_units_2": 128,
+        "hidden_units_3": 48,
+        "learning_rate": 0.0001847006633877254
+      },
+      "user_attrs": {
+        "rmse": 0.5341011823246988,
+        "mae": 0.3881263476080365,
+        "user_rmse": 0.5341011823246988,
+        "user_mae": 0.3881263476080365,
+        "epochs_trained": 15
+      },
+      "state": "COMPLETE"
+    },
+    {
+      "number": 35,
+      "value": 0.5363450581154245,
+      "params": {
+        "embed_size": 32,
+        "hidden_units_1": 256,
+        "hidden_units_2": 96,
+        "hidden_units_3": 48,
+        "learning_rate": 0.0001847965982856369
+      },
+      "user_attrs": {
+        "rmse": 0.5363450581154245,
+        "mae": 0.3898147998385959,
+        "user_rmse": 0.5363450581154245,
+        "user_mae": 0.3898147998385959,
+        "epochs_trained": 15
+      },
+      "state": "COMPLETE"
+    },
+    {
+      "number": 36,
+      "value": 0.5708307870297448,
+      "params": {
+        "embed_size": 64,
+        "hidden_units_1": 256,
+        "hidden_units_2": 128,
+        "hidden_units_3": 48,
+        "learning_rate": 0.0007860345308394534
+      },
+      "user_attrs": {
+        "rmse": 0.5708307870297448,
+        "mae": 0.42257336485385893,
+        "user_rmse": 0.5708307870297448,
+        "user_mae": 0.42257336485385893,
+        "epochs_trained": 15
+      },
+      "state": "COMPLETE"
+    },
+    {
+      "number": 37,
+      "value": 0.5367709841639745,
+      "params": {
+        "embed_size": 32,
+        "hidden_units_1": 64,
+        "hidden_units_2": 96,
+        "hidden_units_3": 64,
+        "learning_rate": 0.0002980089889918719
+      },
+      "user_attrs": {
+        "rmse": 0.5367709841639745,
+        "mae": 0.3895833324988683,
+        "user_rmse": 0.5367709841639745,
+        "user_mae": 0.3895833324988683,
+        "epochs_trained": 15
+      },
+      "state": "COMPLETE"
+    },
+    {
+      "number": 38,
+      "value": 0.5382961313030333,
+      "params": {
+        "embed_size": 64,
+        "hidden_units_1": 256,
+        "hidden_units_2": 96,
+        "hidden_units_3": 48,
+        "learning_rate": 0.0002183280146170732
+      },
+      "user_attrs": {
+        "rmse": 0.5382961313030333,
+        "mae": 0.3928941732115216,
+        "user_rmse": 0.5382961313030333,
+        "user_mae": 0.3928941732115216,
+        "epochs_trained": 15
+      },
+      "state": "COMPLETE"
+    },
+    {
+      "number": 39,
+      "value": 0.5344848792685959,
+      "params": {
+        "embed_size": 32,
+        "hidden_units_1": 64,
+        "hidden_units_2": 128,
+        "hidden_units_3": 64,
+        "learning_rate": 0.00014511445039710108
+      },
+      "user_attrs": {
+        "rmse": 0.5344848792685959,
+        "mae": 0.38804479903644984,
+        "user_rmse": 0.5344848792685959,
+        "user_mae": 0.38804479903644984,
+        "epochs_trained": 15
+      },
+      "state": "COMPLETE"
+    },
+    {
+      "number": 40,
+      "value": 0.5354403126220271,
+      "params": {
+        "embed_size": 96,
+        "hidden_units_1": 256,
+        "hidden_units_2": 128,
+        "hidden_units_3": 48,
+        "learning_rate": 0.00012739145994039992
+      },
+      "user_attrs": {
+        "rmse": 0.5354403126220271,
+        "mae": 0.38918576946523453,
+        "user_rmse": 0.5354403126220271,
+        "user_mae": 0.38918576946523453,
+        "epochs_trained": 15
+      },
+      "state": "COMPLETE"
+    },
+    {
+      "number": 41,
+      "value": 0.534639664536137,
+      "params": {
+        "embed_size": 128,
+        "hidden_units_1": 192,
+        "hidden_units_2": 64,
+        "hidden_units_3": 48,
+        "learning_rate": 0.00010278111836998237
+      },
+      "user_attrs": {
+        "rmse": 0.534639664536137,
+        "mae": 0.388328567955229,
+        "user_rmse": 0.534639664536137,
+        "user_mae": 0.388328567955229,
+        "epochs_trained": 15
+      },
+      "state": "COMPLETE"
+    },
+    {
+      "number": 42,
+      "value": 0.5369750034075297,
+      "params": {
+        "embed_size": 64,
+        "hidden_units_1": 192,
+        "hidden_units_2": 64,
+        "hidden_units_3": 32,
+        "learning_rate": 0.00010017877942821963
+      },
+      "user_attrs": {
+        "rmse": 0.5369750034075297,
+        "mae": 0.390262704677052,
+        "user_rmse": 0.5369750034075297,
+        "user_mae": 0.390262704677052,
+        "epochs_trained": 15
+      },
+      "state": "COMPLETE"
+    },
+    {
+      "number": 43,
+      "value": 0.5350912152651093,
+      "params": {
+        "embed_size": 128,
+        "hidden_units_1": 192,
+        "hidden_units_2": 96,
+        "hidden_units_3": 16,
+        "learning_rate": 0.00016878344604787224
+      },
+      "user_attrs": {
+        "rmse": 0.5350912152651093,
+        "mae": 0.3885949131515291,
+        "user_rmse": 0.5350912152651093,
+        "user_mae": 0.3885949131515291,
+        "epochs_trained": 15
+      },
+      "state": "COMPLETE"
+    },
+    {
+      "number": 44,
+      "value": 0.5348546345502934,
+      "params": {
+        "embed_size": 96,
+        "hidden_units_1": 128,
+        "hidden_units_2": 64,
+        "hidden_units_3": 48,
+        "learning_rate": 0.00012749198958472664
+      },
+      "user_attrs": {
+        "rmse": 0.5348546345502934,
+        "mae": 0.3888546090523402,
+        "user_rmse": 0.5348546345502934,
+        "user_mae": 0.3888546090523402,
+        "epochs_trained": 15
+      },
+      "state": "COMPLETE"
+    },
+    {
+      "number": 45,
+      "value": 0.5628673167697718,
+      "params": {
+        "embed_size": 128,
+        "hidden_units_1": 192,
+        "hidden_units_2": 64,
+        "hidden_units_3": 16,
+        "learning_rate": 0.002296018381184096
+      },
+      "user_attrs": {
+        "rmse": 0.5628673167697718,
+        "mae": 0.41861115717887876,
+        "user_rmse": 0.5628673167697718,
+        "user_mae": 0.41861115717887876,
+        "epochs_trained": 15
+      },
+      "state": "COMPLETE"
+    },
+    {
+      "number": 46,
+      "value": 0.5351963343949131,
+      "params": {
+        "embed_size": 64,
+        "hidden_units_1": 256,
+        "hidden_units_2": 32,
+        "hidden_units_3": 32,
+        "learning_rate": 0.00011770148459376368
+      },
+      "user_attrs": {
+        "rmse": 0.5351963343949131,
+        "mae": 0.38841410949495103,
+        "user_rmse": 0.5351963343949131,
+        "user_mae": 0.38841410949495103,
+        "epochs_trained": 15
+      },
+      "state": "COMPLETE"
+    },
+    {
+      "number": 47,
+      "value": 0.5347768775826206,
+      "params": {
+        "embed_size": 128,
+        "hidden_units_1": 64,
+        "hidden_units_2": 96,
+        "hidden_units_3": 48,
+        "learning_rate": 0.00021982901723874957
+      },
+      "user_attrs": {
+        "rmse": 0.5347768775826206,
+        "mae": 0.38828045467535655,
+        "user_rmse": 0.5347768775826206,
+        "user_mae": 0.38828045467535655,
+        "epochs_trained": 15
+      },
+      "state": "COMPLETE"
+    },
+    {
+      "number": 48,
+      "value": 0.5436627439843396,
+      "params": {
+        "embed_size": 96,
+        "hidden_units_1": 192,
+        "hidden_units_2": 96,
+        "hidden_units_3": 16,
+        "learning_rate": 0.00035512520548743216
+      },
+      "user_attrs": {
+        "rmse": 0.5436627439843396,
+        "mae": 0.3964622985786862,
+        "user_rmse": 0.5436627439843396,
+        "user_mae": 0.3964622985786862,
+        "epochs_trained": 15
+      },
+      "state": "COMPLETE"
+    },
+    {
+      "number": 49,
+      "value": 0.5356580425466867,
+      "params": {
+        "embed_size": 64,
+        "hidden_units_1": 128,
+        "hidden_units_2": 64,
+        "hidden_units_3": 48,
+        "learning_rate": 0.0002672936929985303
+      },
+      "user_attrs": {
+        "rmse": 0.5356580425466867,
+        "mae": 0.3904037785795,
+        "user_rmse": 0.5356580425466867,
+        "user_mae": 0.3904037785795,
+        "epochs_trained": 15
+      },
+      "state": "COMPLETE"
+    }
+  ]
+}

@@ -27,9 +27,14 @@ from libreco.evaluation import evaluate
 
 warnings.filterwarnings('ignore')
 
-# Set up minimal logging for speed
+# Disable GPU for libreco to avoid CUDA compilation issues
+# libreco uses TensorFlow 1.x which has compatibility issues with newer CUDA
+import os
+os.environ['CUDA_VISIBLE_DEVICES'] = '-1'  # Force CPU-only mode
+
+# Set up logging to show progress
 logging.basicConfig(
-    level=logging.WARNING,
+    level=logging.INFO,
     format='%(asctime)s - %(levelname)s - %(message)s',
     handlers=[
         logging.FileHandler('hybrid_deepfm_hyperparameter_tuning_fast.log'),
@@ -273,13 +278,13 @@ class FastHybridDeepFMHyperparameterTuner:
         hidden_units_2 = trial.suggest_int('hidden_units_2', 32, 128, step=32)
         hidden_units_3 = trial.suggest_int('hidden_units_3', 16, 64, step=16)
         learning_rate = trial.suggest_float('learning_rate', 1e-4, 5e-3, log=True)
-        dropout_rate = trial.suggest_float('dropout_rate', 0.1, 0.5, step=0.1)
-        use_bn = trial.suggest_categorical('use_bn', [True, False])
-        
-        # Disable problematic features for Keras 3 compatibility
-        # and to avoid variable reuse issues
-        use_bn = False  # Disable batch normalization for Keras 3 compatibility
-        dropout_rate = None  # Disable dropout to avoid Keras 3 issues
+        # Note: dropout_rate and use_bn are disabled for libreco compatibility
+        # dropout_rate = trial.suggest_float('dropout_rate', 0.1, 0.5, step=0.1)
+        # use_bn = trial.suggest_categorical('use_bn', [True, False])
+
+        # Set to None/False for libreco DeepFM compatibility
+        use_bn = False
+        dropout_rate = None
         
         # Create model
         model = DeepFM(
@@ -338,14 +343,13 @@ class FastHybridDeepFMHyperparameterTuner:
         Returns:
             float: Validation RMSE score (for minimization)
         """
-        # Clear session and reset graph to avoid variable reuse issues
+        # Clear session to avoid memory issues
         tf.keras.backend.clear_session()
-        tf.compat.v1.reset_default_graph()
         
         # Create model
         model = self.create_hybrid_deepfm_model(trial)
         
-        # Train model with early stopping
+        # Train model (libreco doesn't support early stopping via callbacks)
         try:
             model.fit(
                 self.train_data,
@@ -357,7 +361,7 @@ class FastHybridDeepFMHyperparameterTuner:
                 k=10,
                 eval_batch_size=8192
             )
-            
+
             # Evaluate model
             metrics = evaluate(
                 model=model,
@@ -367,13 +371,14 @@ class FastHybridDeepFMHyperparameterTuner:
                 k=10,
                 sample_user_num=1000
             )
-            
+
             rmse = metrics['rmse']
             mae = metrics['mae']
-            
+
         except Exception as e:
-            logger.warning(f"Trial {trial.number} failed: {e}")
-            # Return high RMSE for failed trials
+            # Log the full error for debugging
+            logger.error(f"Trial {trial.number} failed with error: {str(e)}", exc_info=True)
+            # Return high RMSE for failed trials so Optuna can continue
             rmse = 10.0
             mae = 8.0
         
