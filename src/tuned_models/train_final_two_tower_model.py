@@ -325,20 +325,28 @@ class FinalTwoTowerTrainer:
         test_user_ids = []
         
         with torch.no_grad():
-            for batch in test_loader:
+            for batch_idx, batch in enumerate(test_loader):
                 user_features = batch['user_features'].to(device)
                 item_features = batch['item_features'].to(device)
                 ratings = batch['rating'].to(device)
-                
+
                 predictions = model(user_features, item_features)
-                
+
                 test_predictions.extend(predictions.cpu().numpy().flatten())
                 test_actual.extend(ratings.cpu().numpy().flatten())
-                
-                # Get user IDs for user-level metrics
-                # Note: This is a simplified approach - in practice, you'd need to track user IDs
-                # through the data loading process
-                test_user_ids.extend([0] * len(predictions))  # Placeholder for user IDs
+
+                # Get actual user IDs from the test_dataset
+                # Need to map back from batch indices to actual user IDs
+                batch_size = len(predictions)
+                start_idx = batch_idx * test_loader.batch_size
+                for i in range(batch_size):
+                    global_idx = start_idx + i
+                    if global_idx < len(test_dataset):
+                        sample_idx = test_dataset.indices[global_idx]
+                        user_id = self.ratings_df.iloc[sample_idx]['UserID']
+                        test_user_ids.append(user_id)
+                    else:
+                        test_user_ids.append(0)  # Fallback (shouldn't happen)
         
         test_predictions = np.array(test_predictions)
         test_actual = np.array(test_actual)
